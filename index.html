@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OPER - Gestão de Manutenção</title>
     <link rel="stylesheet" href="css/style-harmonizado.css">
+    <link rel="stylesheet" href="css/mobile-enhancements.css">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap">
 </head>
@@ -37,11 +38,12 @@
     <section class="hero">
         <div class="container">
             <div class="hero-image">
-                <img src="images/mulher02.png" alt="Gestão de manutenção mobile">
+                <img src="images/mulher02.png" alt="Gestão de manutenção mobile" class="desktop-image">
+                <img src="images/mulher012.png" alt="Gestão de manutenção mobile" class="mobile-image">
             </div>
             <div class="hero-content">
-                <p class="subtitle">Mobile First</p>
-                <h1 class="title">Sua manutenção na palma da mão</h1>
+                <h2 class="subtitle">Mobile First</h2>
+                <h2 class="title">Sua manutenção na palma da mão</h2>
                 <p class="description">
                     Automatize checklists, abra ordens de serviço pelo celular e comprove conformidade com relatórios
                     auditáveis — tudo em uma única plataforma.
@@ -297,7 +299,8 @@
         <div class="container">
             <div class="faq-content">
                 <div class="faq-image-column">
-                    <img src="images/rapaz001.png" alt="Especialista OPER" class="faq-image">
+                    <img src="images/rapaz001.png" alt="Especialista OPER" class="desktop-image">
+                    <img src="images/faq003.png" alt="Especialista OPER Mobile" class="mobile-image">
                 </div>
                 <div class="faq-text-column">
                     <h2>Não fique com dúvidas</h2>
@@ -356,8 +359,10 @@
                 </div>
             </div>
         </div>
-        </div>
     </section>
+
+    <!-- Image Section - Desktop and Mobile Specific -->
+    <!-- Seção removida - imagens agora estão na seção FAQ acima -->
 
     <!-- O que Há de Novo Section -->
     <section class="news-section">
@@ -371,7 +376,7 @@
             <div class="news-grid">
                 <div class="news-card">
                     <div class="news-image">
-                        <img src="images/rapaz001.png" alt="Especialista em manutenção">
+                        <img src="images/news02.png" alt="Especialista em manutenção">
                     </div>
                     <div class="news-overlay">
                         <h3 class="news-title">Relatórios Automáticos</h3>
@@ -391,7 +396,7 @@
                 </div>
                 <div class="news-card">
                     <div class="news-image">
-                        <img src="images/img20_A.png" alt="Especialista técnica">
+                        <img src="images/news01.png" alt="Especialista técnica">
                     </div>
                     <div class="news-overlay">
                         <h3 class="news-title">Integração IoT</h3>
@@ -414,17 +419,17 @@
         </div>
     </section>
 
-    <!-- Call to Action Section -->
+    <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <div class="cta-image">
-                    <img src="images/garota 001.png" alt="Pessoa sorrindo">
-                </div>
                 <div class="cta-text">
                     <h2>AGENDE UMA DEMONSTRAÇÃO EXCLUSIVA!</h2>
                     <p>Chega de planilhas soltas e surpresas na fiscalização. Veja ao vivo como o OPER te ajuda a garantir conformidade, eficiência e tranquilidade.</p>
                     <a href="#" class="btn btn-cta">Quero ver como funciona</a>
+                </div>
+                <div class="cta-image">
+                    <img src="images/garota 001.png" alt="Pessoa sorrindo">
                 </div>
             </div>
         </div>
@@ -433,6 +438,14 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
+            <div class="footer-content">
+                <h3>AGENDE UMA DEMONSTRAÇÃO EXCLUSIVA!</h3>
+                <p>Chega de planilhas soltas e surpresas na fiscalização. Veja ao vivo como o OPER te ajuda a garantir conformidade, eficiência e tranquilidade.</p>
+                <a href="#" class="btn btn-cta">Quero ver como funciona</a>
+                <div class="footer-image">
+                    <img src="images/garota 001.png" alt="Pessoa sorrindo">
+                </div>
+            </div>
             <div class="social-icons">
                 <a href="https://facebook.com/name" target="_blank"><img src="images/facebook-icon.png"
                         alt="Facebook"></a>
@@ -445,6 +458,7 @@
     </footer>
 
     <script src="js/script-harmonizado.js"></script>
+    <script src="js/mobile-enhancements.js"></script>
 </body>
 
 </html>
